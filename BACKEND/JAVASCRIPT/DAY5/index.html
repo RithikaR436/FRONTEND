@@ -1,0 +1,126 @@
+<script>
+
+    
+    // arr=[1,2,3,,4,5,6,7]
+    // const newarr=arr.find((e)=> e>5)
+    // console.log(newarr);
+    // const newarr1=arr.filter((e)=>e>2)
+    // console.log(newarr1);
+    // 
+    
+    
+    // 1.task1
+
+//    arr=[1,2,3,4,5,6]
+//     const newarr=arr.pop()
+//     //  arr.pop()
+//    console.log(newarr);
+//    console.log(arr);
+   
+   
+// 1.task1
+// arr=[3, 5, 9, 10, 12, 14]
+// arr.forEach((e)=> {
+//     if(e%3==0){
+// console.log(e);
+
+//     }
+// });
+
+
+// 2.task2
+// arr=["react", "JS", "Node", "HTML", "CSS"]
+    
+// arr.map((e)=>{
+//      console.log(e);
+     
+// })
+
+
+// 3.task.3
+//    arrobj=[{ name: "Js", price: 30000 },
+//    { name: "Node", price: 260000 },
+//    { name: "React", price: 10000 },
+//    { name: "Css", price: 20000 }]
+
+//      const newarr=arrobj.find((e)=>e.price>30000)
+//    console.log(newarr);
+
+
+// 4.task4
+// arrobj=[{ name: "Js", price: 30000 },
+//    { name: "Node", price: 260000 },
+//    { name: "React", price: 1000 },
+//    { name: "Css", price: 2000 }]
+   
+//  const newarr=arrobj.filter((e)=>e.price<7000)
+// console.log(newarr);
+
+// 5.task5
+
+// arrobj=[{ name: "Js", price: 30000 },
+//    { name: "Node", price: 260000 },
+//    { name: "React", price: 1000 },
+//    { name: "Css", price: 2000 }]
+//   const newarr= arrobj.reduce((a,c)=>a+c.price,0)
+//     console.log(newarr);
+
+// 6.task6
+// arrobj=[{ name: "Js", price: 5000 },
+//    { name: "Node", price: 10000 },
+//    { name: "React", price: 6000 },
+//    { name: "Css", price: 4000 }]
+//    const newarr=arrobj.find((e)=>{
+//     return e.price>=5000 && e.price<=10000})
+//    const newarr1=arrobj.filter((e)=>
+//    {
+//     return e.price>=5000 && e.price<=10000
+// }
+//  )
+//    console.log(newarr);
+//    console.log(newarr1);
+   
+
+// 7.task7
+// const cart = [
+//     { name: "Keyboard", price: 800, quantity: 2 },
+//     { name: "Mouse", price: 500, quantity: 0 },
+//     { name: "Headset", price: 1200, quantity: 1 }
+// ]; 
+// const filterprocess= cart.filter((e)=>e.quantity>0)
+// console.log(filterprocess);
+
+// const mapprocee=cart.map((e)=>{
+//   return {
+//     name:e.name,
+//   subtotal:e.price * e.quantity}
+// })
+// console.log(mapprocee);
+
+// const reduceprocess=cart.reduce((a,c)=>{
+// return a+c.price
+// },0)
+// console.log(reduceprocess);
+
+
+// 8.task.8
+const marks = [45, 60, 75];
+
+const updatedMarks = marks.map((mark) => {
+    mark + 5;
+});
+
+console.log(updatedMarks);
+const updatedMarks1 = marks.map((mark) => {
+    return mark + 5;
+});
+
+console.log(updatedMarks1);
+
+marks.forEach((e)=> {
+    console.log(e);
+})
+
+
+    
+</script>
