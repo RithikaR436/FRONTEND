@@ -1,0 +1,92 @@
+<script>
+    // const add=(cb)=>{
+    //     let b=20
+        
+        
+    //     const sum=()=>{
+    //         b++
+    //         console.log(b);
+            
+    //     }
+    //     return sum
+    // }
+    //  const newprocess =add(sum)
+    //  newprocess()
+    // // const add=(cb)=>{
+    // //     cb(30)
+    // //     const newprocess=(value)=>{
+    // //        value++
+    // //        console.log(value);
+           
+    // //     }
+    // // }
+    // // add(newprocess)
+
+
+
+
+    // 1.task1
+//     function greet(username, callback) {
+//     callback(username);
+// }
+
+// function welcome(name) {
+//     console.log(`Hello ${name}, Welcome to JavaScript!`);
+// }
+
+// greet("Mukund", welcome);
+
+
+
+
+// 2.task2
+// function counter() {
+//     let count = 0;
+
+//     function inner() {
+//         count++;
+//         console.log(count);
+//     }
+
+//     return inner;
+// }
+
+// const result = counter();
+
+// result();
+// result();
+// result();
+// result();
+// result();
+
+
+
+// 3.task3
+
+function checkNumber(num) {
+    return new Promise((resolve, reject) => {
+        if (num % 2 === 0) {
+            resolve("Even Number");
+        } 
+        else {
+            reject("Odd Number");
+        }
+    });
+}
+
+checkNumber(10)
+    .then((result) => {
+        console.log(result);
+    })
+    .catch((error) => {
+        console.log(error);
+    });
+
+checkNumber(7)
+    .then((result) => {
+        console.log(result);
+    })
+    .catch((error) => {
+        console.log(error);
+    });
+</script>
